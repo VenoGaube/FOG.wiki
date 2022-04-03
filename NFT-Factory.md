@@ -15,3 +15,8 @@ Users will have the option to keep these NFTs for themselves or use them for cer
 - We'll use Access Control so that only certain user roles can mint items using the awardItem function.
 - **awardItem function**, it takes the user address and the tokenURI as the 2 arguments, where the tokenURI is a JSON object describing the NFTs properties/attributes.
 - We also need to have a wallet interface implemented if we want to accept safe transfers.
+
+## Deployment of the NFT contract locally
+
+- truffle compile
+- truffle migrate
