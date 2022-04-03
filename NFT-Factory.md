@@ -18,5 +18,6 @@ Users will have the option to keep these NFTs for themselves or use them for cer
 
 ## Deployment of the NFT contract locally
 
+- npm install truffle
 - truffle compile
 - truffle migrate
