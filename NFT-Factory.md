@@ -35,4 +35,10 @@ A logs folder appears in your directory and you've started the node.
 - truffle compile
 - truffle migrate
 
+## Testing
+We added a test folder to the project, to run the test you will first need to install chai with:
+- npm install --save-dev @ethereum-waffle/chai
+After that run the local node and then run:
+- truffle test test/DecenterJournalToken.test.js
+
 
