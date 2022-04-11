@@ -27,6 +27,8 @@ java -classpath rskj-core-3.3.0-IRIS-all.jar -Drpc.providers.web.cors=*-Drpc.pro
 - For the node to be accessible leave the terminal running and open a new terminal window to connect to the node over HTTP with the following command:
 curl http://localhost:4444/ -s -X POST -H "Content-Type: application/json" --data "{\"jsonrpc\":\"2.0\",\"method\":\"eth_blockNumber\",\"params\":[],\"id\":1}"
 
+A logs folder appears in your directory and you've started the node.
+
 ## Deployment of the NFT contract locally
 
 - npm install truffle
@@ -34,4 +36,3 @@ curl http://localhost:4444/ -s -X POST -H "Content-Type: application/json" --dat
 - truffle migrate
 
 
-A logs folder appears in your directory and you've started the node.
