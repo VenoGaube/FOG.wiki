@@ -26,8 +26,8 @@ Users will have the option to keep these NFTs for themselves or use them for cer
 
 * We provide a RSKJ.jar node file inside of the NFT folder
 * Verify the authenticity of RSKj with the comand:
- ** Windows: certutil -hashfile rskj-core-3.3.0-IRIS-all.jar SHA256
- ** Others: sha256sum rskj-core-3.3.0-IRIS-all.jar
+ * Windows: certutil -hashfile rskj-core-3.3.0-IRIS-all.jar SHA256
+ * Others: sha256sum rskj-core-3.3.0-IRIS-all.jar
 * To start the node, cd into the NFT folder and run:
 java -classpath rskj-core-3.3.0-IRIS-all.jar -Drpc.providers.web.cors=*-Drpc.providers.web.ws.enabled=true co.rsk.Start --regtest
 
