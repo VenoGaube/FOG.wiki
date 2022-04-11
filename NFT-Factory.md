@@ -18,14 +18,18 @@ Users will have the option to keep these NFTs for themselves or use them for cer
 
 ## Deplyoment of the local node
 
-- We provide a RSKJ.jar node file inside of the NFT folder
-- Verify the authenticity of RSKj with the comand:
- -- Windows: certutil -hashfile rskj-core-3.3.0-IRIS-all.jar SHA256
- -- Others: sha256sum rskj-core-3.3.0-IRIS-all.jar
-- To start the node, cd into the NFT folder and run:
-java -classpath rskj-core-3.3.0-IRIS-all.jar -Drpc.providers.web.cors=*-Drpc.providers.web.ws.enabled=true co.rsk.Start --regtest
-- For the node to be accessible leave the terminal running and open a new terminal window to connect to the node over HTTP with the following command:
-curl http://localhost:4444/ -s -X POST -H "Content-Type: application/json" --data "{\"jsonrpc\":\"2.0\",\"method\":\"eth_blockNumber\",\"params\":[],\"id\":1}"
+We provide a RSKJ.jar node file inside of the NFT folder. Verify the authenticity of RSKj with the comand:
+
+ - Windows: certutil -hashfile rskj-core-3.3.0-IRIS-all.jar SHA256
+ - Others: sha256sum rskj-core-3.3.0-IRIS-all.jar
+
+To start the node, cd into the NFT folder and run:
+
+- java -classpath rskj-core-3.3.0-IRIS-all.jar -Drpc.providers.web.cors=*-Drpc.providers.web.ws.enabled=true co.rsk.Start --regtest
+
+For the node to be accessible leave the terminal running and open a new terminal window to connect to the node over HTTP with the following command:
+
+- curl http://localhost:4444/ -s -X POST -H "Content-Type: application/json" --data "{\"jsonrpc\":\"2.0\",\"method\":\"eth_blockNumber\",\"params\":[],\"id\":1}"
 
 A logs folder appears in your directory and you've started the node.
 
@@ -38,7 +42,9 @@ A logs folder appears in your directory and you've started the node.
 ## Testing
 We added a test folder to the project, to run the test you will first need to install chai with:
 - npm install --save-dev @ethereum-waffle/chai
+
 After that run the local node and then run:
+
 - truffle test test/DecenterJournalToken.test.js
 
 
