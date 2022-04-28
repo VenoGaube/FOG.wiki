@@ -24,3 +24,7 @@ Update functionalities are separated into authority and user modified functional
 
 ### Delete
 As nothing on the blockchain cannot be truly deleted, the user account is deactivated by changing user address to 0x0 and the hash value to 0. In this way, there will never be a sender with such address and will never be able to take this account to their own wallet.
+
+### Verify
+Verification is implemented through hashing of private key. The private key serves as a password, and the contract address as a key. The key is hashed and the value is compared to that in the contract. If there is a match, user is verified.
+
