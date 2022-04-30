@@ -30,6 +30,11 @@ Users will have the option to keep these NFTs for themselves or use them for cer
 - Run Ganache locally
 - npx truffle console --network=rinkeby
 - truffle migrate
+- let test = await DecenterJournalToken.deployed()
+- await test.claimItem('https://ipfs.io/ipfs/QmfQ2h8bRe4na4A1ZrC7o5jL894DqE9H71UNFrmgM4YQxQ')
+- test.address
+
+https://testnets.opensea.io/assets/0x714Ea56f8C2E06896c582335Fe7Da3A2561E7590/1
 
 
 ## Testing
