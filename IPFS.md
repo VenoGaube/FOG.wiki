@@ -10,6 +10,13 @@ IPFS nodes must be bootstrapped to find peers, meaning they must have ip address
 4. Upload file with `ipfs add -r export/some_file.txt` or using RPC API `curl -X POST -F file=/path_to/some_file.txt "http://127.0.0.1:5001/api/v0/add"`.
 5. Download file with `ipfs cat QmcfFS2MFVJRvn6ZLKPSDga69BxipAyo3hnmRHjjPfVjkU` or using RPC API `curl -X POST "http://127.0.0.1:5001/api/v0/cat?arg=QmcfFS2MFVJRvn6ZLKPSDga69BxipAyo3hnmRHjjPfVjkU`.
 
+#### Configuration
+Configuration file of IPFS node can be seen using `ipfs config show` command which prints out config file in its entirety. To see specific field you can write `ipfs config Addresses.API`. To change a field you type `ipfs config Addresses.API 172.0.0.1:8080`.
+```bash
+> ipfs config Addresses.API
+127.0.0.1:5001
+```
+
 ## IPFS Microservice
 Microservice will be used to add publications to the [IPFS](https://ipfs.io/) network and to retrieve them. Backend REST API will be developed in Golang with a web framework called Gin. We will be running an IPFS node with an [official docker image](https://hub.docker.com/r/ipfs/go-ipfs/) inside of a container.
 
