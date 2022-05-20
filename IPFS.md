@@ -3,6 +3,13 @@ The InterPlanetary File System is a protocol and peer-to-peer network for storin
 
 IPFS nodes must be bootstrapped to find peers, meaning they must have ip address of other nodes inside their configuration to be able to connect to entire network. Content can be addressed with unique identifiers that are written as a string `QmcfFS2MFVJRvn6ZLKPSDga69BxipAyo3hnmRHjjPfVjkU`. IPFS node checks if any of its peers have content with given ID and downloads it.
 
+#### Setup IPFS node locally
+1. [Download](https://hub.docker.com/r/ipfs/go-ipfs/) official docker image.
+2. Run image using this [tutorial ](https://docs.ipfs.io/how-to/run-ipfs-inside-docker/#set-up) as guideline.
+3. Check if you have any peers in swarm with command `ipfs swarm peers`. Node needs to be connected to at least two other nodes in order to expose HTTP RPC API which allows you to communicate with IPFS programmatically.
+4. Upload file with `ipfs add -r export/some_file.txt` or using RPC API `curl -X POST -F file=/path_to/some_file.txt "http://127.0.0.1:5001/api/v0/add"`.
+5. Download file with `ipfs cat QmcfFS2MFVJRvn6ZLKPSDga69BxipAyo3hnmRHjjPfVjkU` or using RPC API `curl -X POST "http://127.0.0.1:5001/api/v0/cat?arg=QmcfFS2MFVJRvn6ZLKPSDga69BxipAyo3hnmRHjjPfVjkU`.
+
 ## IPFS Microservice
 Microservice will be used to add publications to the [IPFS](https://ipfs.io/) network and to retrieve them. Backend REST API will be developed in Golang with a web framework called Gin. We will be running an IPFS node with an [official docker image](https://hub.docker.com/r/ipfs/go-ipfs/) inside of a container.
 
